@@ -1,0 +1,22 @@
+# Simulation Wiki
+
+## Road Map
+### For 1.0 Release
+- 1,000,000 particles: Engine and Renderer performant and scalable
+- Arbitary input to the Engine
+- Full abstractions of particle properties, and collision detectors and resolvers
+- Renderer: pause, rewind, fast forward, and move the view 
+- Test actions on Linux, Windows, and Mac
+- Common code library between applications
+- High test coverage
+
+### High In The Sky Goals
+- 1,000,000,000,000 particles: Engine and Renderer VERY performant and scalable
+- Raw celestial data as input
+- Ability to use the Engine in reverse to predict the past
+- Angular position and velocity
+- Alerts of collisions or of particular states of the system
+- Liquid simulations
+- Atmospheric simulations
+- Hairy non smooth objects
+- Renderer: textures and colouring options
