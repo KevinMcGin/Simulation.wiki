@@ -1,5 +1,8 @@
 # Simulation Wiki
 
+# Where We Are
+- 10,000 particles
+
 ## Road Map
 ### 1.0 Release Goals
 - 1,000,000 particles: Engine and Renderer performant and scalable
