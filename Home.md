@@ -1,7 +1,7 @@
 # Simulation Wiki
 
 ## Road Map
-### For 1.0 Release
+### 1.0 Release Goals
 - 1,000,000 particles: Engine and Renderer performant and scalable
 - Arbitary input to the Engine
 - Full abstractions of particle properties, and collision detectors and resolvers
