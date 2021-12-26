@@ -15,6 +15,9 @@
 - Raw celestial data as input
 - Ability to use the Engine in reverse to predict the past
 - Angular position and velocity
+- Varying definitions of collision detections and collision resoloutions
+- Varying definitions of particles
+- Large objects described as groups of particles
 - Alerts of collisions or of particular states of the system
 - Liquid simulations
 - Atmospheric simulations
