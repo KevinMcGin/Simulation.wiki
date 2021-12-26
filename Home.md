@@ -17,9 +17,8 @@
 - Angular position and velocity
 - Varying definitions of collision detections and collision resoloutions
 - Varying definitions of particles
-- Large objects described as groups of particles
+- Large objects described as groups of particles (Hairy non smooth objects)
 - Alerts of collisions or of particular states of the system
 - Liquid simulations
 - Atmospheric simulations
-- Hairy non smooth objects
-- Renderer: textures and colouring options
+- - Renderer: textures and colouring options
