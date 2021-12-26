@@ -21,4 +21,4 @@
 - Alerts of collisions or of particular states of the system
 - Liquid simulations
 - Atmospheric simulations
-- - Renderer: textures and colouring options
+- Renderer: textures and colouring options
