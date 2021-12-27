@@ -23,6 +23,7 @@
 - 1,000,000,000,000 particles: Engine and Renderer VERY performant and scalable
 - Multiple GPUs, multithreading, and multiple computers
 - Raw celestial data as input
+- Electromagnetic forces
 - Ability to use the Engine in reverse to predict the past
 - Angular position and velocity
 - Varying definitions of collision detections and collision resoloutions
