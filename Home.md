@@ -1,6 +1,6 @@
 # Simulation Wiki
 
-# Where We Are
+## Where We Are
 - 10,000 particles
 
 ## Road Map
