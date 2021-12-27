@@ -1,11 +1,17 @@
 # Simulation Wiki
 
-## Where We Are
-- 10,000 particles
+## State Of The Art
+- 10,000 particles simulated on the Engine
+- Calculations all performed on the GPU
+- Bugs on large input on the GPU
+- Option to calculate on the CPU
+- Engine output rendered by the Renderer
 
 ## Road Map
+
 ### 1.0 Release Goals
 - 1,000,000 particles: Engine and Renderer performant and scalable
+- Bug free
 - Arbitary input to the Engine
 - Full abstractions of particle properties, and collision detectors and resolvers
 - Renderer: pause, rewind, fast forward, and move the view 
@@ -15,6 +21,7 @@
 
 ### High In The Sky Goals
 - 1,000,000,000,000 particles: Engine and Renderer VERY performant and scalable
+- Multiple GPUs, multithreading, and multiple computers
 - Raw celestial data as input
 - Ability to use the Engine in reverse to predict the past
 - Angular position and velocity
