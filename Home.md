@@ -1,13 +1,12 @@
 # Simulation Wiki
 
-## State Of The Art
-- 10,000 particles simulated on the Engine
-- Calculations all performed on the GPU
-- Bugs on large input on the GPU
-- Option to calculate on the CPU
-- Engine output rendered by the Renderer
-
 ## Road Map
+
+### State Of The Art
+- 10,000 particles simulated on the Engine
+- Calculations performed on the GPU or CPU
+- Bugs on large input on the GPU
+- Engine output rendered by the Renderer
 
 ### 1.0 Release Goals
 - 1,000,000 particles: Engine and Renderer performant and scalable
