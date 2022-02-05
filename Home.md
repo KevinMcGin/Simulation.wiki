@@ -6,7 +6,7 @@
 - 30,000 particles simulated on the Engine
 - Calculations performed on the GPU or CPU
 - Bugs on large and/or dense input on the GPU
-- Randomised input modelling a rotating disk
+- Randomised input, modelling a rotating disk
 - Engine output rendered by the Renderer
 
 ### 1.0 Release Goals
